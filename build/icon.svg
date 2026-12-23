@@ -1,0 +1,26 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d3f8f"/>
+      <stop offset="0.55" stop-color="#1b5f8f"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="pg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e6edf7"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bg)"/>
+  <!-- open book -->
+  <path d="M256 150c-26-20-62-30-104-30-14 0-24 2-32 5v236c9-3 19-5 32-5 42 0 78 10 104 30z" fill="url(#pg)"/>
+  <path d="M256 150c26-20 62-30 104-30 14 0 24 2 32 5v236c-9-3-19-5-32-5-42 0-78 10-104 30z" fill="url(#pg)"/>
+  <path d="M256 150v236" stroke="#1d3f8f" stroke-width="10" opacity="0.25"/>
+  <!-- text lines -->
+  <g stroke="#1d3f8f" stroke-width="14" stroke-linecap="round" opacity="0.38">
+    <path d="M120 214h84M120 258h84M120 302h56"/>
+    <path d="M308 214h84M308 258h84M308 302h56"/>
+  </g>
+  <!-- bookmark ribbon -->
+  <path d="M300 128h64v96l-32-26-32 26z" fill="#f0a33b"/>
+  <path d="M300 128h64v18h-64z" fill="#d98a22"/>
+</svg>
